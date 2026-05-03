@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(node -e \"const o = require\\('openai'\\); const c = new o.default\\(\\); console.log\\(Object.getOwnPropertyNames\\(Object.getPrototypeOf\\(c.files\\)\\)\\)\")",
+      "Bash(node -e \"const o = require\\('openai'\\); console.log\\(Object.getOwnPropertyNames\\(o.default.prototype.files?.constructor?.prototype || {}\\)\\)\")",
+      "Bash(node -e \"const {Files} = require\\('openai/resources/files'\\); console.log\\(Object.getOwnPropertyNames\\(Files.prototype\\)\\)\")",
+      "Bash(node -e \"const {Files} = require\\('openai/resources/files.js'\\); console.log\\(Object.getOwnPropertyNames\\(Files.prototype\\)\\)\")"
+    ]
+  }
+}
